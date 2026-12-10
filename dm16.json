@@ -39,20 +39,6 @@
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
-   "key": "Jianpian",
-   "name": "🎞️ 荐片|1080P",
-   "type": 3,
-   "api": "csp_Jianpian",
-   "searchable": 1,
-   "quickSearch": 0,
-   "ext": {
-    "site": "https://api.ztcgi.com"
-   },
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt",
-   "timeout": 6,
-   "filterable": 1
-  },
-  {
    "key": "jinying",
    "name": "🦅 金鹰资源",
    "type": 3,
@@ -63,6 +49,18 @@
    "timeout": 6,
    "ext": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
+  },
+  {
+   "key": "金鹰云",
+   "name": "🌤️ 金鹰云",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt",
+   "timeout": 6
   },
   {
    "key": "feifan",
@@ -149,6 +147,18 @@
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
+   "key": "暴风备线",
+   "name": "🌬️ 暴风备线",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://bfzy2.tv/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt",
+   "timeout": 6
+  },
+  {
    "key": "guangsu",
    "name": "💫 光速资源",
    "type": 3,
@@ -159,6 +169,18 @@
    "timeout": 6,
    "ext": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
+  },
+  {
+   "key": "光速备线",
+   "name": "🔌 光速备线",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://api.guangsuapi.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt",
+   "timeout": 6
   },
   {
    "key": "优酷资源",
@@ -254,60 +276,6 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "https://api.zuidapi.com/api.php/provide/vod",
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt",
-   "timeout": 6
-  },
-  {
-   "key": "AppDramaPingguo",
-   "name": "🍎 苹果|1080P",
-   "type": 3,
-   "api": "csp_AppDrama",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": {
-    "appName": "小苹果",
-    "commonKey": "ed5fdsgucxumegqa",
-    "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
-    "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
-    "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-    "pkg": "com.juechufsh.android.xpg1",
-    "host": "",
-    "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
-    "version": "1.0.0.3",
-    "decrypt": "1",
-    "danmu": true,
-    "danmu_api": "https://dm.211.li/nonay"
-   },
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt",
-   "timeout": 6
-  },
-  {
-   "key": "Gz360",
-   "name": "🍂 瓜子|秒播|备选",
-   "type": 3,
-   "api": "csp_Gz360",
-   "searchable": 1,
-   "filterable": 1,
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt",
-   "timeout": 6,
-   "quickSearch": 1
-  },
-  {
-   "key": "AppRJ",
-   "name": "🔁 热播|高清",
-   "type": 3,
-   "api": "csp_AppRJ",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": {
-    "url": "http://v.rbotv.cn",
-    "block": [
-     "线路二(点击切换)",
-     "CO4K"
-    ]
-   },
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt",
    "timeout": 6
   },
