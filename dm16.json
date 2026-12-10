@@ -75,18 +75,6 @@
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
-   "key": "maoyan",
-   "name": "👁️ 猫眼资源",
-   "type": 3,
-   "api": "csp_CmsDanmu",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "timeout": 6,
-   "ext": "https://api.maoyanapi.top/api.php/provide/vod",
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
-  },
-  {
    "key": "zuida",
    "name": "👑 最大资源",
    "type": 3,
@@ -284,17 +272,6 @@
    "name": "🍏 苹果影视",
    "type": 3,
    "api": "csp_LiteApple",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "timeout": 6,
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
-  },
-  {
-   "key": "sp360",
-   "name": "🎲 三六视频",
-   "type": 3,
-   "api": "csp_SP360",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
