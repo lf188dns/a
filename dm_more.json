@@ -179,6 +179,28 @@
    "timeout": 6
   },
   {
+   "key": "jinying",
+   "name": "🦅 金鹰资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "http://jyzyapi.com/provide/vod/from/jinyingm3u8"
+  },
+  {
+   "key": "zuida",
+   "name": "👑 最大资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "http://zuidazy.me/api.php/provide/vod"
+  },
+  {
    "key": "fourk",
    "name": "🎏 4K动漫",
    "type": 3,
@@ -244,6 +266,72 @@
    "searchable": 1,
    "filterable": 1,
    "timeout": 6
+  },
+  {
+   "key": "modu_dm",
+   "name": "🎌 魔都动漫",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://caiji.moduapi.cc/api.php/provide/vod"
+  },
+  {
+   "key": "zuida2",
+   "name": "🗝️ 最大备用",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://api.zuidapi.com/api.php/provide/vod"
+  },
+  {
+   "key": "maoyan",
+   "name": "👁️ 猫眼资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://api.maoyanapi.top/api.php/provide/vod"
+  },
+  {
+   "key": "zy360",
+   "name": "🧭 360资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://360zyzz.com/api.php/provide/vod"
+  },
+  {
+   "key": "qilin",
+   "name": "🦄 麒麟资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://www.qlys.cc/api.php/provide/vod"
+  },
+  {
+   "key": "baofeng",
+   "name": "🌪️ 暴风资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://bfzy2.tv/api.php/provide/vod/from/bfzym3u8"
   },
   {
    "key": "liteapple",
