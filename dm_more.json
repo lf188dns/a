@@ -247,7 +247,7 @@
   },
   {
    "key": "gugu",
-   "name": "🐦 咕咕动漫",
+   "name": "🐦 咕咕动漫|备选",
    "type": 3,
    "quickSearch": 1,
    "api": "csp_AppGet",
@@ -347,7 +347,7 @@
   },
   {
    "key": "saohuo",
-   "name": "🧨 骚火影视",
+   "name": "🧨 骚火影视|备选",
    "type": 3,
    "api": "csp_SaoHuo",
    "playerType": 2,
@@ -359,7 +359,7 @@
   },
   {
    "key": "jinpai",
-   "name": "🏅 金牌影视",
+   "name": "🏅 金牌影视|备选",
    "type": 3,
    "api": "csp_Jpys",
    "ext": "https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
@@ -370,7 +370,7 @@
   },
   {
    "key": "batian",
-   "name": "8️⃣ 八天弹幕",
+   "name": "8️⃣ 八天弹幕|备选",
    "type": 3,
    "quickSearch": 1,
    "api": "csp_AppGet",
@@ -389,7 +389,7 @@
   },
   {
    "key": "wuba",
-   "name": "5️⃣ 五八弹幕",
+   "name": "5️⃣ 五八弹幕|备选",
    "type": 3,
    "quickSearch": 1,
    "api": "csp_AppGet",
@@ -408,7 +408,7 @@
   },
   {
    "key": "manbo",
-   "name": "🐴 曼波动漫",
+   "name": "🐴 曼波动漫|备选",
    "type": 3,
    "quickSearch": 1,
    "api": "csp_AppGet",
@@ -425,7 +425,7 @@
   },
   {
    "key": "yaya",
-   "name": "🐣 丫丫弹幕",
+   "name": "🐣 丫丫弹幕|备选",
    "type": 3,
    "quickSearch": 1,
    "api": "csp_AppGet",
@@ -442,7 +442,7 @@
   },
   {
    "key": "shuzi",
-   "name": "🧮 数字弹幕",
+   "name": "🧮 数字弹幕|备选",
    "type": 3,
    "quickSearch": 1,
    "api": "csp_AppGet",
