@@ -256,16 +256,6 @@
    "timeout": 6
   },
   {
-   "key": "guazi",
-   "name": "🌻 瓜子秒播",
-   "type": 3,
-   "api": "csp_Gz360",
-   "searchable": 1,
-   "filterable": 1,
-   "quickSearch": 1,
-   "timeout": 6
-  },
-  {
    "key": "aikan",
    "name": "👀 爱看影视",
    "type": 3,
