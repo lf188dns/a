@@ -24,6 +24,18 @@
    "ext": "http://jyzyapi.com/provide/vod/from/jinyingm3u8"
   },
   {
+   "key": "boshi",
+   "name": "🧸 播视童趣",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "jar": "https://gitee.com/kevin0973/lc/raw/master/lib/lcby.jar",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1,
+   "ext": "https://gitee.com/kevin0973/lc/raw/master/lib/%E6%92%AD%E8%A7%86%E7%AB%A5%E8%B6%A3.json",
+   "timeout": 6
+  },
+  {
    "key": "feifan",
    "name": "🍀 非凡资源",
    "type": 3,
@@ -92,6 +104,17 @@
    "filterable": 1,
    "timeout": 6,
    "ext": "http://zuidazy.me/api.php/provide/vod"
+  },
+  {
+   "key": "modu_dm",
+   "name": "🎌 魔都动漫",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://caiji.moduapi.cc/api.php/provide/vod"
   },
   {
    "key": "hongniu",
@@ -180,62 +203,6 @@
    "filterable": 1,
    "timeout": 6,
    "ext": "https://www.qlys.cc/api.php/provide/vod"
-  },
-  {
-   "key": "iqiyi",
-   "name": "🎭 爱奇艺资源",
-   "type": 3,
-   "api": "csp_CmsDanmu",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "timeout": 6,
-   "ext": "https://iqiyizyapi.com/api.php/provide/vod"
-  },
-  {
-   "key": "boshi",
-   "name": "🧸 播视童趣",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "jar": "https://gitee.com/kevin0973/lc/raw/master/lib/lcby.jar",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1,
-   "ext": "https://gitee.com/kevin0973/lc/raw/master/lib/%E6%92%AD%E8%A7%86%E7%AB%A5%E8%B6%A3.json",
-   "timeout": 6
-  },
-  {
-   "key": "aidan",
-   "name": "🍬 艾旦资源",
-   "type": 3,
-   "api": "csp_CmsDanmu",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "timeout": 6,
-   "ext": "http://lovedan.net/api.php/provide/vod"
-  },
-  {
-   "key": "zuida2",
-   "name": "🗝️ 最大备用",
-   "type": 3,
-   "api": "csp_CmsDanmu",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "timeout": 6,
-   "ext": "https://api.zuidapi.com/api.php/provide/vod"
-  },
-  {
-   "key": "modu_dm",
-   "name": "🎌 魔都动漫",
-   "type": 3,
-   "api": "csp_CmsDanmu",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "timeout": 6,
-   "ext": "https://caiji.moduapi.cc/api.php/provide/vod"
   }
  ],
  "lives": [
