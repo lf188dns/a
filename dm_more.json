@@ -1,141 +1,6 @@
 {
  "sites": [
   {
-   "key": "zijin",
-   "name": "💜 紫金弹幕",
-   "type": 3,
-   "quickSearch": 1,
-   "api": "csp_AppGet",
-   "ext": {
-    "url": "http://www.zjcvod.com",
-    "site": "",
-    "dataKey": "ab4e9a421675f14b",
-    "dataIv": "ab4e9a421675f14b",
-    "deviceId": "",
-    "version": "",
-    "ua": ""
-   },
-   "searchable": 1,
-   "filterable": 1,
-   "timeout": 6
-  },
-  {
-   "key": "appdrama",
-   "name": "🍏 苹果1080P",
-   "type": 3,
-   "api": "csp_AppDrama",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": {
-    "appName": "小苹果",
-    "commonKey": "ed5fdsgucxumegqa",
-    "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
-    "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
-    "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-    "pkg": "com.juechufsh.android.xpg1",
-    "host": "",
-    "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
-    "version": "1.0.0.3",
-    "decrypt": "1",
-    "danmu": true,
-    "danmu_api": "https://dm.211.li/nonay"
-   },
-   "timeout": 6
-  },
-  {
-   "key": "yuanxiao",
-   "name": "🌺 元咲动漫",
-   "type": 3,
-   "quickSearch": 1,
-   "api": "csp_AppGet",
-   "ext": {
-    "url": "http://cic.aicg.fun",
-    "dataKey": "2c4h36abd96se10u",
-    "dataIv": "2c4h36abd96se10u"
-   },
-   "searchable": 1,
-   "filterable": 1,
-   "timeout": 6
-  },
-  {
-   "key": "jianpian",
-   "name": "🎯 荐片高清",
-   "type": 3,
-   "api": "csp_Jianpian",
-   "searchable": 1,
-   "quickSearch": 0,
-   "ext": {
-    "site": "https://api.ztcgi.com"
-   },
-   "filterable": 1,
-   "timeout": 6
-  },
-  {
-   "key": "laimi",
-   "name": "🍚 莱米弹幕",
-   "type": 3,
-   "quickSearch": 1,
-   "api": "csp_AppGet",
-   "ext": {
-    "url": "",
-    "site": "http://laiget-1313189639.cos.ap-guangzhou.myqcloud.com/laimi.txt",
-    "dataKey": "ce032244d093b3e2",
-    "dataIv": "ce032244d093b3e2",
-    "deviceId": "",
-    "version": ""
-   },
-   "searchable": 1,
-   "filterable": 1,
-   "timeout": 6
-  },
-  {
-   "key": "nongmin",
-   "name": "🌾 农民影视",
-   "type": 3,
-   "api": "csp_Wwys",
-   "jar": "https://gitee.com/kevin0973/lc/raw/master/lib/260304.jar",
-   "ext": "https://vip.wwgz.cn:5200",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "timeout": 6
-  },
-  {
-   "key": "xifan",
-   "name": "🥣 稀饭动漫",
-   "type": 3,
-   "quickSearch": 1,
-   "api": "csp_AppGet",
-   "ext": {
-    "url": "",
-    "site": "https://xfapp-1305390065.cos.ap-guangzhou.myqcloud.com/getapp.txt",
-    "dataKey": "1yZ2Spn9krnzVKoC",
-    "dataIv": "1yZ2Spn9krnzVKoC",
-    "deviceId": "",
-    "version": ""
-   },
-   "searchable": 1,
-   "filterable": 1,
-   "timeout": 6
-  },
-  {
-   "key": "huohu",
-   "name": "🦊 火狐弹幕",
-   "type": 3,
-   "quickSearch": 1,
-   "api": "csp_AppGet",
-   "ext": {
-    "url": "http://huohu.yihn.cc",
-    "dataKey": "huohushipingetap",
-    "dataIv": "huohushipingetap",
-    "version": "140"
-   },
-   "searchable": 1,
-   "filterable": 1,
-   "timeout": 6
-  },
-  {
    "key": "tuxiaobei",
    "name": "🐇 兔小贝",
    "type": 3,
@@ -145,37 +10,6 @@
    "filterable": 1,
    "jar": "https://gitee.com/kevin0973/lc/raw/master/lib/lcby.jar",
    "ext": "https://gitee.com/kevin0973/lc/raw/master/lib/%E5%85%94%E5%B0%8F%E8%B4%9D.json",
-   "timeout": 6
-  },
-  {
-   "key": "boshi",
-   "name": "🧸 播视童趣",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "jar": "https://gitee.com/kevin0973/lc/raw/master/lib/lcby.jar",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1,
-   "ext": "https://gitee.com/kevin0973/lc/raw/master/lib/%E6%92%AD%E8%A7%86%E7%AB%A5%E8%B6%A3.json",
-   "timeout": 6
-  },
-  {
-   "key": "shucai",
-   "name": "🥦 蔬菜弹幕",
-   "type": 3,
-   "quickSearch": 1,
-   "api": "csp_AppGet",
-   "ext": {
-    "url": "http://huohu.yihn.cc",
-    "site": "",
-    "dataKey": "huohushipingetap",
-    "dataIv": "huohushipingetap",
-    "deviceId": "",
-    "version": "140",
-    "ua": ""
-   },
-   "searchable": 1,
-   "filterable": 1,
    "timeout": 6
   },
   {
@@ -190,15 +24,26 @@
    "ext": "http://jyzyapi.com/provide/vod/from/jinyingm3u8"
   },
   {
-   "key": "zuida",
-   "name": "👑 最大资源",
+   "key": "feifan",
+   "name": "🍀 非凡资源",
    "type": 3,
    "api": "csp_CmsDanmu",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 6,
-   "ext": "http://zuidazy.me/api.php/provide/vod"
+   "ext": "https://ffzy5.tv/api.php/provide/vod"
+  },
+  {
+   "key": "maoyan",
+   "name": "👁️ 猫眼资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://api.maoyanapi.top/api.php/provide/vod"
   },
   {
    "key": "fourk",
@@ -238,89 +83,37 @@
    "timeout": 6
   },
   {
-   "key": "mifan",
-   "name": "🍙 米饭动漫",
-   "type": 3,
-   "quickSearch": 1,
-   "api": "csp_AppGet",
-   "ext": {
-    "url": "https://get.mymifun.com",
-    "dataKey": "GETMIFUNGEIMIFUN",
-    "dataIv": "GETMIFUNGEIMIFUN"
-   },
-   "searchable": 1,
-   "filterable": 1,
-   "timeout": 6
-  },
-  {
-   "key": "fanshu",
-   "name": "🍠 番薯动漫",
-   "type": 3,
-   "quickSearch": 1,
-   "api": "csp_AppGet",
-   "ext": {
-    "url": "https://new.app.bytegooty.com",
-    "dataKey": "N4yj7l7xKxHF4*gz",
-    "dataIv": "N4yj7l7xKxHF4*gz"
-   },
-   "searchable": 1,
-   "filterable": 1,
-   "timeout": 6
-  },
-  {
-   "key": "modu_dm",
-   "name": "🎌 魔都动漫",
+   "key": "zuida",
+   "name": "👑 最大资源",
    "type": 3,
    "api": "csp_CmsDanmu",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 6,
-   "ext": "https://caiji.moduapi.cc/api.php/provide/vod"
+   "ext": "http://zuidazy.me/api.php/provide/vod"
   },
   {
-   "key": "zuida2",
-   "name": "🗝️ 最大备用",
+   "key": "hongniu",
+   "name": "🐃 红牛资源",
    "type": 3,
    "api": "csp_CmsDanmu",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 6,
-   "ext": "https://api.zuidapi.com/api.php/provide/vod"
+   "ext": "https://www.hongniuzy2.com/api.php/provide/vod"
   },
   {
-   "key": "maoyan",
-   "name": "👁️ 猫眼资源",
+   "key": "haohua",
+   "name": "🎁 豪华资源",
    "type": 3,
    "api": "csp_CmsDanmu",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 6,
-   "ext": "https://api.maoyanapi.top/api.php/provide/vod"
-  },
-  {
-   "key": "zy360",
-   "name": "🧭 360资源",
-   "type": 3,
-   "api": "csp_CmsDanmu",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "timeout": 6,
-   "ext": "https://360zyzz.com/api.php/provide/vod"
-  },
-  {
-   "key": "qilin",
-   "name": "🦄 麒麟资源",
-   "type": 3,
-   "api": "csp_CmsDanmu",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "timeout": 6,
-   "ext": "https://www.qlys.cc/api.php/provide/vod"
+   "ext": "https://hhzyapi.com/api.php/provide/vod"
   },
   {
    "key": "baofeng",
@@ -334,44 +127,115 @@
    "ext": "https://bfzy2.tv/api.php/provide/vod/from/bfzym3u8"
   },
   {
-   "key": "liteapple",
-   "name": "🍎 苹果影视",
+   "key": "guangsu",
+   "name": "💫 光速资源",
    "type": 3,
-   "api": "csp_LiteApple",
+   "api": "csp_CmsDanmu",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 6
+   "timeout": 6,
+   "ext": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8"
   },
   {
-   "key": "sp360",
-   "name": "🎲 三六视频",
+   "key": "zy360",
+   "name": "🧭 360资源",
    "type": 3,
-   "api": "csp_SP360",
+   "api": "csp_CmsDanmu",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 6
+   "timeout": 6,
+   "ext": "https://360zyzz.com/api.php/provide/vod"
   },
   {
-   "key": "qiyou",
-   "name": "🎨 奇优影视",
+   "key": "subo",
+   "name": "📦 速播资源",
    "type": 3,
-   "api": "csp_Qiyou",
+   "api": "csp_CmsDanmu",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 6
+   "timeout": 6,
+   "ext": "https://subocj.com/api.php/provide/vod"
   },
   {
-   "key": "w1905",
-   "name": "🎥 1905影视",
+   "key": "huya",
+   "name": "🐯 虎牙资源",
    "type": 3,
-   "api": "csp_Web1905",
+   "api": "csp_CmsDanmu",
    "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://www.huyaapi.com/api.php/provide/vod"
+  },
+  {
+   "key": "qilin",
+   "name": "🦄 麒麟资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://www.qlys.cc/api.php/provide/vod"
+  },
+  {
+   "key": "iqiyi",
+   "name": "🎭 爱奇艺资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://iqiyizyapi.com/api.php/provide/vod"
+  },
+  {
+   "key": "boshi",
+   "name": "🧸 播视童趣",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "jar": "https://gitee.com/kevin0973/lc/raw/master/lib/lcby.jar",
+   "searchable": 0,
    "quickSearch": 0,
-   "filterable": 0,
+   "filterable": 1,
+   "ext": "https://gitee.com/kevin0973/lc/raw/master/lib/%E6%92%AD%E8%A7%86%E7%AB%A5%E8%B6%A3.json",
    "timeout": 6
+  },
+  {
+   "key": "aidan",
+   "name": "🍬 艾旦资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "http://lovedan.net/api.php/provide/vod"
+  },
+  {
+   "key": "zuida2",
+   "name": "🗝️ 最大备用",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://api.zuidapi.com/api.php/provide/vod"
+  },
+  {
+   "key": "modu_dm",
+   "name": "🎌 魔都动漫",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://caiji.moduapi.cc/api.php/provide/vod"
   }
  ],
  "lives": [
