@@ -1,18 +1,6 @@
 {
  "sites": [
   {
-   "key": "tuxiaobei",
-   "name": "🐇 兔小贝",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "jar": "https://gitee.com/kevin0973/lc/raw/master/lib/lcby.jar",
-   "ext": "https://gitee.com/kevin0973/lc/raw/master/lib/%E5%85%94%E5%B0%8F%E8%B4%9D.json",
-   "timeout": 6
-  },
-  {
    "key": "jinying",
    "name": "🦅 金鹰资源",
    "type": 3,
@@ -21,19 +9,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 6,
-   "ext": "http://jyzyapi.com/provide/vod/from/jinyingm3u8"
-  },
-  {
-   "key": "boshi",
-   "name": "🧸 播视童趣",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "jar": "https://gitee.com/kevin0973/lc/raw/master/lib/lcby.jar",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1,
-   "ext": "https://gitee.com/kevin0973/lc/raw/master/lib/%E6%92%AD%E8%A7%86%E7%AB%A5%E8%B6%A3.json",
-   "timeout": 6
+   "ext": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
    "key": "feifan",
@@ -44,7 +21,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 6,
-   "ext": "https://ffzy5.tv/api.php/provide/vod"
+   "ext": "https://ffzy5.tv/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
    "key": "maoyan",
@@ -55,44 +33,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 6,
-   "ext": "https://api.maoyanapi.top/api.php/provide/vod"
-  },
-  {
-   "key": "fourk",
-   "name": "🎏 4K动漫",
-   "type": 3,
-   "api": "csp_XBPQDanmu",
-   "jar": "https://gitee.com/kevin0973/lc/raw/master/lib/xyqxbpq.jar",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": {
-    "请求头": "User-Agent$MOBILE_UA",
-    "编码": "UTF-8",
-    "主页url": "https://cn.agekkkk.com/",
-    "数组": "lazyload\"&&</a>",
-    "标题": "title=\"&&\"",
-    "图片": "data-original=\"&&\"",
-    "副标题": "bbFB text-right\"><b>&&</b>",
-    "链接": "href=\"&&\"",
-    "播放数组": "class=\"play-list-content\"&&</ul>",
-    "播放列表": "<a&&a>",
-    "播放链接": "href=\"&&\"",
-    "播放标题": ">&&</",
-    "线路数组": "href=\"\\#playlist&&</a>",
-    "线路标题": "陆城专线",
-    "跳转播放链接": "urlDecode(var player_*\"url\":\"&&\")",
-    "搜索url": "https://cn.agekkkk.com/search/{wd}----------{pg}---.html",
-    "搜索数组": "lazyload\"&&</a>",
-    "搜索标题": "title=\"&&\"",
-    "搜索图片": "data-original=\"&&\"",
-    "搜索副标题": "bbFB text-right\"><b>&&</b>",
-    "搜索链接": "href=\"&&\"",
-    "简介": "style=\"display: none;\">&&</span>",
-    "分类url": "https://cn.agekkkk.com/type/{cateId}-{catePg}.html",
-    "分类": "日韩漫$1#国产漫$2#动态漫$5#特摄片$4#欧美漫$3"
-   },
-   "timeout": 6
+   "ext": "https://api.maoyanapi.top/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
    "key": "zuida",
@@ -103,7 +45,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 6,
-   "ext": "http://zuidazy.me/api.php/provide/vod"
+   "ext": "http://zuidazy.me/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
    "key": "modu_dm",
@@ -114,7 +57,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 6,
-   "ext": "https://caiji.moduapi.cc/api.php/provide/vod"
+   "ext": "https://caiji.moduapi.cc/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
    "key": "hongniu",
@@ -125,7 +69,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 6,
-   "ext": "https://www.hongniuzy2.com/api.php/provide/vod"
+   "ext": "https://www.hongniuzy2.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
    "key": "haohua",
@@ -136,7 +81,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 6,
-   "ext": "https://hhzyapi.com/api.php/provide/vod"
+   "ext": "https://hhzyapi.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
    "key": "baofeng",
@@ -147,7 +93,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 6,
-   "ext": "https://bfzy2.tv/api.php/provide/vod/from/bfzym3u8"
+   "ext": "https://bfzy2.tv/api.php/provide/vod/from/bfzym3u8",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
    "key": "guangsu",
@@ -158,7 +105,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 6,
-   "ext": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8"
+   "ext": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
    "key": "zy360",
@@ -169,7 +117,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 6,
-   "ext": "https://360zyzz.com/api.php/provide/vod"
+   "ext": "https://360zyzz.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
    "key": "subo",
@@ -180,7 +129,21 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 6,
-   "ext": "https://subocj.com/api.php/provide/vod"
+   "ext": "https://subocj.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
+  },
+  {
+   "key": "bdzy",
+   "name": "☁️ 百度云zy",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "ext": "https://api.apibdzy.com/api.php/provide/vod",
+   "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
    "key": "huya",
@@ -191,7 +154,8 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 6,
-   "ext": "https://www.huyaapi.com/api.php/provide/vod"
+   "ext": "https://www.huyaapi.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
    "key": "qilin",
@@ -202,7 +166,34 @@
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 6,
-   "ext": "https://www.qlys.cc/api.php/provide/vod"
+   "ext": "https://www.qlys.cc/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
+  },
+  {
+   "key": "热播",
+   "name": "🔥 热播多线",
+   "type": 3,
+   "api": "csp_TianV3",
+   "ext": {
+    "url": "http://v.rbotv.cn"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
+  },
+  {
+   "key": "csp_ttian",
+   "name": "📺 天天影视",
+   "type": 3,
+   "api": "csp_DanmuWrapper",
+   "ext": "{\"api\": \"TTian\", \"ext\": \"7lj763gg0939791h1l3888jig44gi291li\"}",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   }
  ],
  "lives": [
