@@ -1,6 +1,44 @@
 {
  "sites": [
   {
+   "key": "drpy_js_豆瓣",
+   "name": "📊 豆瓣排行",
+   "type": 3,
+   "api": "csp_Douban",
+   "ext": "https://gitee.com/jiandan1232/BabyOS/raw/master/test/douban.json",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt",
+   "timeout": 6,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "热播",
+   "name": "🔥 热播多线",
+   "type": 3,
+   "api": "csp_TianV3",
+   "ext": {
+    "url": "http://v.rbotv.cn"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
+  },
+  {
+   "key": "csp_ttian",
+   "name": "📺 天天影视",
+   "type": 3,
+   "api": "csp_DanmuWrapper",
+   "ext": "{\"api\": \"TTian\", \"ext\": \"7lj763gg0939791h1l3888jig44gi291li\"}",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
+  },
+  {
    "key": "Jianpian",
    "name": "🎞️ 荐片|1080P",
    "type": 3,
@@ -123,6 +161,30 @@
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
+   "key": "优酷资源",
+   "name": "🎬 优酷资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://api.ukuapi88.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt",
+   "timeout": 6
+  },
+  {
+   "key": "无尽资源",
+   "name": "♾️ 无尽资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://api.wujinapi.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt",
+   "timeout": 6
+  },
+  {
    "key": "zy360",
    "name": "🧭 360资源",
    "type": 3,
@@ -184,6 +246,18 @@
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
+   "key": "最大备用",
+   "name": "🗃️ 最大备用",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://api.zuidapi.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt",
+   "timeout": 6
+  },
+  {
    "key": "AppDramaPingguo",
    "name": "🍎 苹果|1080P",
    "type": 3,
@@ -236,18 +310,6 @@
    },
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt",
    "timeout": 6
-  },
-  {
-   "key": "drpy_js_豆瓣",
-   "name": "📊 豆瓣排行",
-   "type": 3,
-   "api": "csp_Douban",
-   "ext": "https://gitee.com/jiandan1232/BabyOS/raw/master/test/douban.json",
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt",
-   "timeout": 6,
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
   },
   {
    "key": "liteapple",
@@ -306,30 +368,16 @@
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
-   "key": "热播",
-   "name": "🔥 热播多线",
+   "key": "艾旦资源",
+   "name": "🌙 艾旦资源",
    "type": 3,
-   "api": "csp_TianV3",
-   "ext": {
-    "url": "http://v.rbotv.cn"
-   },
+   "api": "csp_CmsDanmu",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "timeout": 6,
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
-  },
-  {
-   "key": "csp_ttian",
-   "name": "📺 天天影视",
-   "type": 3,
-   "api": "csp_DanmuWrapper",
-   "ext": "{\"api\": \"TTian\", \"ext\": \"7lj763gg0939791h1l3888jig44gi291li\"}",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "timeout": 6,
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
+   "ext": "http://lovedan.net/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt",
+   "timeout": 6
   }
  ],
  "lives": [
