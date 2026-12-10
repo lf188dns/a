@@ -39,18 +39,6 @@
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
   },
   {
-   "key": "jinying",
-   "name": "🦅 金鹰资源",
-   "type": 3,
-   "api": "csp_CmsDanmu",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "timeout": 6,
-   "ext": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a19.txt"
-  },
-  {
    "key": "金鹰云",
    "name": "🌤️ 金鹰云",
    "type": 3,
