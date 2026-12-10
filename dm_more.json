@@ -286,16 +286,6 @@
    "timeout": 6
   },
   {
-   "key": "yd",
-   "name": "📱 移动影视",
-   "type": 3,
-   "api": "csp_YD",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "timeout": 6
-  },
-  {
    "key": "ningmeng",
    "name": "🍋 柠檬影视",
    "type": 3,
