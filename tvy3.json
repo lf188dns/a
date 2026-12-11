@@ -1,0 +1,41 @@
+{
+ "flags": [],
+ "parses": [],
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a139.txt",
+ "sites": [
+  {
+   "key": "he",
+   "name": "🛰懂片·聚合·V38",
+   "type": 3,
+   "api": "csp_HeCms",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "{\"sites\": [{\"name\": \"豪华\", \"api\": \"https://hhzyapi.com/api.php/provide/vod\"}, {\"name\": \"光速\", \"api\": \"https://api.guangsuapi.com/api.php/provide/vod\"}, {\"name\": \"暴风\", \"api\": \"https://bfzy2.tv/api.php/provide/vod\"}, {\"name\": \"360\", \"api\": \"https://360zyzz.com/api.php/provide/vod\"}, {\"name\": \"红牛\", \"api\": \"https://www.hongniuzy2.com/api.php/provide/vod\"}, {\"name\": \"优酷\", \"api\": \"https://api.ukuapi88.com/api.php/provide/vod\"}, {\"name\": \"量子\", \"api\": \"https://lzizy4.com/api.php/provide/vod\"}, {\"name\": \"无尽\", \"api\": \"https://api.wujinapi.me/api.php/provide/vod\"}, {\"name\": \"百度\", \"api\": \"https://api.apibdzy.com/api.php/provide/vod\"}, {\"name\": \"豪华2\", \"api\": \"http://hhzyapi.com/api.php/provide/vod\"}, {\"name\": \"光速2\", \"api\": \"http://api.guangsuapi.com/api.php/provide/vod\"}, {\"name\": \"量子2\", \"api\": \"http://lzizy4.com/api.php/provide/vod\"}]}",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a139.txt"
+  },
+  {
+   "key": "rb",
+   "name": "🍂┃热播┃高清·V38",
+   "type": 3,
+   "api": "csp_TianV3Dm",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": {
+    "url": "http://v.rbotv.cn"
+   },
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a139.txt"
+  },
+  {
+   "key": "db",
+   "name": "🍂┃杜北┃秒播·V38",
+   "type": 3,
+   "api": "csp_DubkDm",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a139.txt"
+  }
+ ]
+}
