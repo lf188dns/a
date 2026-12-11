@@ -1,545 +1,569 @@
 {
-  "sites": [
-    {
-      "key": "drpy_js_豆瓣",
-      "name": "📊 豆瓣排行",
-      "type": 3,
-      "api": "csp_Douban",
-      "ext": "https://gitee.com/jiandan1232/BabyOS/raw/master/test/douban.json",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
-      "timeout": 6,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "热播",
-      "name": "🔥 热播多线",
-      "type": 3,
-      "api": "csp_TianV3",
-      "ext": {
-        "url": "http://v.rbotv.cn"
-      },
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 6,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "csp_ttian",
-      "name": "📺 天天影视",
-      "type": 3,
-      "api": "csp_DanmuWrapper",
-      "ext": "{\"api\": \"TTian\", \"ext\": \"7lj763gg0939791h1l3888jig44gi291li\"}",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 6,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "金鹰云",
-      "name": "🌤️ 金鹰云",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
-      "timeout": 6
-    },
-    {
-      "key": "feifan",
-      "name": "🍀 非凡资源",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 6,
-      "ext": "https://ffzy5.tv/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "zuida",
-      "name": "👑 最大资源",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 6,
-      "ext": "http://zuidazy.me/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "modu_dm",
-      "name": "🎌 魔都动漫",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 6,
-      "ext": "https://caiji.moduapi.cc/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "hongniu",
-      "name": "🐃 红牛资源",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 6,
-      "ext": "https://www.hongniuzy2.com/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "haohua",
-      "name": "🎁 豪华资源",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 6,
-      "ext": "https://hhzyapi.com/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "baofeng",
-      "name": "🌪️ 暴风资源",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 6,
-      "ext": "https://bfzy2.tv/api.php/provide/vod/from/bfzym3u8",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "暴风备线",
-      "name": "🌬️ 暴风备线",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://bfzy2.tv/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
-      "timeout": 6
-    },
-    {
-      "key": "guangsu",
-      "name": "💫 光速资源",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 6,
-      "ext": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "光速备线",
-      "name": "🔌 光速备线",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://api.guangsuapi.com/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
-      "timeout": 6
-    },
-    {
-      "key": "优酷资源",
-      "name": "🎬 优酷资源",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://api.ukuapi88.com/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
-      "timeout": 6
-    },
-    {
-      "key": "无尽资源",
-      "name": "♾️ 无尽资源",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://api.wujinapi.com/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
-      "timeout": 6
-    },
-    {
-      "key": "zy360",
-      "name": "🧭 360资源",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 6,
-      "ext": "https://360zyzz.com/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "subo",
-      "name": "📦 速播资源",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 6,
-      "ext": "https://subocj.com/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "bdzy",
-      "name": "☁️ 百度云zy",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "ext": "https://api.apibdzy.com/api.php/provide/vod",
-      "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 6,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "huya",
-      "name": "🐯 虎牙资源",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 6,
-      "ext": "https://www.huyaapi.com/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "qilin",
-      "name": "🦄 麒麟资源",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 6,
-      "ext": "https://www.qlys.cc/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "最大备用",
-      "name": "🗃️ 最大备用",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://api.zuidapi.com/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
-      "timeout": 6
-    },
-    {
-      "key": "liteapple",
-      "name": "🍏 苹果影视",
-      "type": 3,
-      "api": "csp_LiteApple",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 6,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "qiyou",
-      "name": "🎨 奇优影视",
-      "type": 3,
-      "api": "csp_Qiyou",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 6,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "w1905",
-      "name": "🎥 1905影视",
-      "type": 3,
-      "api": "csp_Web1905",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "timeout": 6,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "nongmin",
-      "name": "🌾 农民影视",
-      "type": 3,
-      "api": "csp_Wwys",
-      "ext": "https://vip.wwgz.cn:5200",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 6,
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
-    },
-    {
-      "key": "艾旦资源",
-      "name": "🌙 艾旦资源",
-      "type": 3,
-      "api": "csp_CmsDanmu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "http://lovedan.net/api.php/provide/vod",
-      "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
-      "timeout": 6
-    }
-  ],
-  "lives": [
-    {
-      "name": "综合直播",
-      "type": 0,
-      "url": "http://193.123.86.190:14888/TV/iptv.php",
-      "ua": "bingcha/1.1 (mianfeifenxiang)",
-      "timeout": 5,
-      "playerType": 1
-    },
-    {
-      "name": "Guovin",
-      "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
-      "timeout": 5,
-      "playerType": 1
-    },
-    {
-      "name": "咪咕1",
-      "type": 0,
-      "url": "http://www.52top.com.cn:678/downloads/migu.txt",
-      "timeout": 5,
-      "playerType": 1
-    },
-    {
-      "name": "央卫港",
-      "type": 0,
-      "url": "shturl.cc/FuNtp4rBQkBvWRoXuchy2ygWrILHX1gtHFVbB4Ir0yTZdVpuS4Tb",
-      "timeout": 5,
-      "playerType": 1
-    },
-    {
-      "name": "咕噜直播",
-      "type": 0,
-      "url": "https://dl.kstore.dev/download/14851/gulu_live.m3u",
-      "timeout": 5,
-      "playerType": 1
-    },
-    {
-      "name": "裤佬直播",
-      "type": 0,
-      "url": "https://iptv.445569.xyz/live.m3u",
-      "timeout": 5,
-      "playerType": 1
-    },
-    {
-      "name": "体育和地区直播",
-      "type": 0,
-      "url": "shturl.cc/MirdLeWQHi64XNhKwyPLz4DHRDsGZmdiqg7KiE",
-      "timeout": 5,
-      "playerType": 1
-    },
-    {
-      "name": "祥总直播",
-      "type": 0,
-      "url": "http://xiang.hyperphp.com/migu.txt",
-      "timeout": 5,
-      "playerType": 1
-    }
-  ],
-  "ads": [
-    "lzizy1.com",
-    "lzizy4.com",
-    "vip.ffzy",
-    "hd.ffzy"
-  ],
-  "parses": [],
-  "flags": [
-    "ijk"
-  ],
-  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
-  "spiderTimeout": 10,
-  "player": {
-    "ijk": {
-      "enable": true,
-      "hardDecode": false,
-      "cache": 10,
-      "bufferTime": 1200
-    },
-    "exo": {
-      "enable": false
-    }
+ "sites": [
+  {
+   "key": "drpy_js_豆瓣",
+   "name": "📊 豆瓣排行",
+   "type": 3,
+   "api": "csp_Douban",
+   "ext": "https://gitee.com/jiandan1232/BabyOS/raw/master/test/douban.json",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
+   "timeout": 6,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
   },
-  "ijk": [
+  {
+   "key": "热播",
+   "name": "🔥 热播多线",
+   "type": 3,
+   "api": "csp_TianV3",
+   "ext": {
+    "url": "http://v.rbotv.cn"
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "csp_ttian",
+   "name": "📺 天天影视",
+   "type": 3,
+   "api": "csp_DanmuWrapper",
+   "ext": "{\"api\": \"TTian\", \"ext\": \"7lj763gg0939791h1l3888jig44gi291li\"}",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "jinpai",
+   "name": "🥇 金牌影视",
+   "type": 3,
+   "api": "csp_JinPaiF",
+   "ext": "https://www.scjtsw.cn",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a80.txt",
+   "timeout": 15
+  },
+  {
+   "key": "金鹰云",
+   "name": "🌤️ 金鹰云",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
+   "timeout": 6
+  },
+  {
+   "key": "feifan",
+   "name": "🍀 非凡资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://ffzy5.tv/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "zuida",
+   "name": "👑 最大资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "http://zuidazy.me/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "modu_dm",
+   "name": "🎌 魔都动漫",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://caiji.moduapi.cc/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "hongniu",
+   "name": "🐃 红牛资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://www.hongniuzy2.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "haohua",
+   "name": "🎁 豪华资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://hhzyapi.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "baofeng",
+   "name": "🌪️ 暴风资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://bfzy2.tv/api.php/provide/vod/from/bfzym3u8",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "暴风备线",
+   "name": "🌬️ 暴风备线",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://bfzy2.tv/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
+   "timeout": 6
+  },
+  {
+   "key": "guangsu",
+   "name": "💫 光速资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "光速备线",
+   "name": "🔌 光速备线",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://api.guangsuapi.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
+   "timeout": 6
+  },
+  {
+   "key": "优酷资源",
+   "name": "🎬 优酷资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://api.ukuapi88.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
+   "timeout": 6
+  },
+  {
+   "key": "无尽资源",
+   "name": "♾️ 无尽资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://api.wujinapi.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
+   "timeout": 6
+  },
+  {
+   "key": "zy360",
+   "name": "🧭 360资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://360zyzz.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "subo",
+   "name": "📦 速播资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://subocj.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "bdzy",
+   "name": "☁️ 百度云zy",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "ext": "https://api.apibdzy.com/api.php/provide/vod",
+   "ua": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "huya",
+   "name": "🐯 虎牙资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://www.huyaapi.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "qilin",
+   "name": "🦄 麒麟资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "ext": "https://www.qlys.cc/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "最大备用",
+   "name": "🗃️ 最大备用",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://api.zuidapi.com/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
+   "timeout": 6
+  },
+  {
+   "key": "liteapple",
+   "name": "🍏 苹果影视",
+   "type": 3,
+   "api": "csp_LiteApple",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "qiyou",
+   "name": "🎨 奇优影视",
+   "type": 3,
+   "api": "csp_Qiyou",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "w1905",
+   "name": "🎥 1905影视",
+   "type": 3,
+   "api": "csp_Web1905",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "timeout": 6,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "nongmin",
+   "name": "🌾 农民影视",
+   "type": 3,
+   "api": "csp_Wwys",
+   "ext": "https://vip.wwgz.cn:5200",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 6,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt"
+  },
+  {
+   "key": "艾旦资源",
+   "name": "🌙 艾旦资源",
+   "type": 3,
+   "api": "csp_CmsDanmu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "http://lovedan.net/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
+   "timeout": 6
+  },
+  {
+   "key": "jp539",
+   "name": "🎬 539影视",
+   "type": 3,
+   "api": "csp_Jp39Site",
+   "ext": "https://www.539539.xyz",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a80.txt",
+   "timeout": 10
+  }
+ ],
+ "lives": [
+  {
+   "name": "综合直播",
+   "type": 0,
+   "url": "http://193.123.86.190:14888/TV/iptv.php",
+   "ua": "bingcha/1.1 (mianfeifenxiang)",
+   "timeout": 5,
+   "playerType": 1
+  },
+  {
+   "name": "Guovin",
+   "type": 0,
+   "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
+   "timeout": 5,
+   "playerType": 1
+  },
+  {
+   "name": "咪咕1",
+   "type": 0,
+   "url": "http://www.52top.com.cn:678/downloads/migu.txt",
+   "timeout": 5,
+   "playerType": 1
+  },
+  {
+   "name": "央卫港",
+   "type": 0,
+   "url": "shturl.cc/FuNtp4rBQkBvWRoXuchy2ygWrILHX1gtHFVbB4Ir0yTZdVpuS4Tb",
+   "timeout": 5,
+   "playerType": 1
+  },
+  {
+   "name": "咕噜直播",
+   "type": 0,
+   "url": "https://dl.kstore.dev/download/14851/gulu_live.m3u",
+   "timeout": 5,
+   "playerType": 1
+  },
+  {
+   "name": "裤佬直播",
+   "type": 0,
+   "url": "https://iptv.445569.xyz/live.m3u",
+   "timeout": 5,
+   "playerType": 1
+  },
+  {
+   "name": "体育和地区直播",
+   "type": 0,
+   "url": "shturl.cc/MirdLeWQHi64XNhKwyPLz4DHRDsGZmdiqg7KiE",
+   "timeout": 5,
+   "playerType": 1
+  },
+  {
+   "name": "祥总直播",
+   "type": 0,
+   "url": "http://xiang.hyperphp.com/migu.txt",
+   "timeout": 5,
+   "playerType": 1
+  }
+ ],
+ "ads": [
+  "lzizy1.com",
+  "lzizy4.com",
+  "vip.ffzy",
+  "hd.ffzy"
+ ],
+ "parses": [],
+ "flags": [
+  "ijk"
+ ],
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a28.txt",
+ "spiderTimeout": 10,
+ "player": {
+  "ijk": {
+   "enable": true,
+   "hardDecode": false,
+   "cache": 10,
+   "bufferTime": 1200
+  },
+  "exo": {
+   "enable": false
+  }
+ },
+ "ijk": [
+  {
+   "group": "软解码",
+   "options": [
     {
-      "group": "软解码",
-      "options": [
-        {
-          "category": 4,
-          "name": "opensles",
-          "value": "0"
-        },
-        {
-          "category": 4,
-          "name": "overlay-format",
-          "value": "842225234"
-        },
-        {
-          "category": 4,
-          "name": "framedrop",
-          "value": "1"
-        },
-        {
-          "category": 4,
-          "name": "soundtouch",
-          "value": "1"
-        },
-        {
-          "category": 4,
-          "name": "start-on-prepared",
-          "value": "1"
-        },
-        {
-          "category": 1,
-          "name": "http-detect-range-support",
-          "value": "0"
-        },
-        {
-          "category": 1,
-          "name": "fflags",
-          "value": "fastseek"
-        },
-        {
-          "category": 4,
-          "name": "mediacodec",
-          "value": "0"
-        },
-        {
-          "category": 4,
-          "name": "mediacodec-auto-rotate",
-          "value": "0"
-        },
-        {
-          "category": 4,
-          "name": "mediacodec-handle-resolution-change",
-          "value": "0"
-        },
-        {
-          "category": 4,
-          "name": "mediacodec-hevc",
-          "value": "0"
-        },
-        {
-          "category": 1,
-          "name": "dns_cache_timeout",
-          "value": "600000000"
-        }
-      ]
+     "category": 4,
+     "name": "opensles",
+     "value": "0"
     },
     {
-      "group": "硬解码",
-      "options": [
-        {
-          "category": 4,
-          "name": "opensles",
-          "value": "0"
-        },
-        {
-          "category": 4,
-          "name": "overlay-format",
-          "value": "842225234"
-        },
-        {
-          "category": 4,
-          "name": "framedrop",
-          "value": "1"
-        },
-        {
-          "category": 4,
-          "name": "soundtouch",
-          "value": "1"
-        },
-        {
-          "category": 4,
-          "name": "start-on-prepared",
-          "value": "1"
-        },
-        {
-          "category": 1,
-          "name": "http-detect-range-support",
-          "value": "0"
-        },
-        {
-          "category": 1,
-          "name": "fflags",
-          "value": "fastseek"
-        },
-        {
-          "category": 1,
-          "name": "skip_loop_filter",
-          "value": "48"
-        },
-        {
-          "category": 1,
-          "name": "reconnect",
-          "value": "1"
-        },
-        {
-          "category": 1,
-          "name": "max-buffer-size",
-          "value": "4194304"
-        },
-        {
-          "category": 4,
-          "name": "enable-accurate-seek",
-          "value": "0"
-        },
-        {
-          "category": 4,
-          "name": "mediacodec",
-          "value": "1"
-        },
-        {
-          "category": 4,
-          "name": "mediacodec-auto-rotate",
-          "value": "1"
-        },
-        {
-          "category": 4,
-          "name": "mediacodec-handle-resolution-change",
-          "value": "0"
-        },
-        {
-          "category": 4,
-          "name": "mediacodec-hevc",
-          "value": "1"
-        }
-      ]
+     "category": 4,
+     "name": "overlay-format",
+     "value": "842225234"
+    },
+    {
+     "category": 4,
+     "name": "framedrop",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "soundtouch",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "start-on-prepared",
+     "value": "1"
+    },
+    {
+     "category": 1,
+     "name": "http-detect-range-support",
+     "value": "0"
+    },
+    {
+     "category": 1,
+     "name": "fflags",
+     "value": "fastseek"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-auto-rotate",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-handle-resolution-change",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-hevc",
+     "value": "0"
+    },
+    {
+     "category": 1,
+     "name": "dns_cache_timeout",
+     "value": "600000000"
     }
-  ]
+   ]
+  },
+  {
+   "group": "硬解码",
+   "options": [
+    {
+     "category": 4,
+     "name": "opensles",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "overlay-format",
+     "value": "842225234"
+    },
+    {
+     "category": 4,
+     "name": "framedrop",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "soundtouch",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "start-on-prepared",
+     "value": "1"
+    },
+    {
+     "category": 1,
+     "name": "http-detect-range-support",
+     "value": "0"
+    },
+    {
+     "category": 1,
+     "name": "fflags",
+     "value": "fastseek"
+    },
+    {
+     "category": 1,
+     "name": "skip_loop_filter",
+     "value": "48"
+    },
+    {
+     "category": 1,
+     "name": "reconnect",
+     "value": "1"
+    },
+    {
+     "category": 1,
+     "name": "max-buffer-size",
+     "value": "4194304"
+    },
+    {
+     "category": 4,
+     "name": "enable-accurate-seek",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-auto-rotate",
+     "value": "1"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-handle-resolution-change",
+     "value": "0"
+    },
+    {
+     "category": 4,
+     "name": "mediacodec-hevc",
+     "value": "1"
+    }
+   ]
+  }
+ ]
 }
