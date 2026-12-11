@@ -27,18 +27,6 @@
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt"
   },
   {
-   "key": "drpy_js_豆瓣",
-   "name": "📊 豆瓣排行",
-   "type": 3,
-   "api": "csp_Douban",
-   "ext": "https://gitee.com/jiandan1232/BabyOS/raw/master/test/douban.json",
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt",
-   "timeout": 6,
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "金鹰云",
    "name": "🌤️ 金鹰云",
    "type": 3,
