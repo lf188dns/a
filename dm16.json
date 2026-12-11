@@ -1,18 +1,6 @@
 {
  "sites": [
   {
-   "key": "drpy_js_豆瓣",
-   "name": "📊 豆瓣排行",
-   "type": 3,
-   "api": "csp_Douban",
-   "ext": "https://gitee.com/jiandan1232/BabyOS/raw/master/test/douban.json",
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt",
-   "timeout": 6,
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "热播",
    "name": "🔥 热播多线",
    "type": 3,
@@ -28,7 +16,7 @@
   },
   {
    "key": "csp_ttian",
-   "name": "📺 天天影视",
+   "name": "🛰️ 天天影视",
    "type": 3,
    "api": "csp_DanmuWrapper",
    "ext": "{\"api\": \"TTian\", \"ext\": \"7lj763gg0939791h1l3888jig44gi291li\"}",
@@ -39,16 +27,16 @@
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt"
   },
   {
-   "key": "jinpai",
-   "name": "🥇 金牌影视",
+   "key": "drpy_js_豆瓣",
+   "name": "📊 豆瓣排行",
    "type": 3,
-   "api": "csp_JinPaiF",
-   "ext": "https://www.scjtsw.cn",
+   "api": "csp_Douban",
+   "ext": "https://gitee.com/jiandan1232/BabyOS/raw/master/test/douban.json",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt",
+   "timeout": 6,
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
-   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt",
-   "timeout": 15
+   "filterable": 1
   },
   {
    "key": "金鹰云",
@@ -121,6 +109,18 @@
    "timeout": 6,
    "ext": "https://hhzyapi.com/api.php/provide/vod",
    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt"
+  },
+  {
+   "key": "jinpai",
+   "name": "🥇 金牌影视",
+   "type": 3,
+   "api": "csp_JinPaiF",
+   "ext": "https://www.scjtsw.cn",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a86.txt",
+   "timeout": 15
   },
   {
    "key": "baofeng",
