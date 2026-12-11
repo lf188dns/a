@@ -6,7 +6,12 @@
    "name": "💥豆瓣排行💥",
    "type": 3,
    "api": "csp_Douban",
-   "ext": "https://gitee.com/jiandan1232/BabyOS/raw/master/test/douban.json"
+   "ext": "https://gitee.com/jiandan1232/BabyOS/raw/master/test/douban.json",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 8
   },
   {
    "key": "Gz360",
@@ -14,7 +19,10 @@
    "type": 3,
    "api": "csp_Gz360",
    "searchable": 1,
-   "filterable": 1
+   "filterable": 1,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "quickSearch": 1,
+   "timeout": 8
   },
   {
    "key": "4kcz",
@@ -24,7 +32,9 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "ext": "https://www.4kcz.com,https://www.cz4k.com,https://www.czzy.site"
+   "ext": "https://www.4kcz.com,https://www.cz4k.com,https://www.czzy.site",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "timeout": 8
   },
   {
    "key": "AppDramaPingguo",
@@ -47,7 +57,9 @@
     "decrypt": "1",
     "danmu": true,
     "danmu_api": "https://dm.211.li/nonay"
-   }
+   },
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "timeout": 8
   },
   {
    "key": "AppRJ",
@@ -57,7 +69,9 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
-   "ext": {}
+   "ext": {},
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "timeout": 8
   },
   {
    "key": "Jianpian",
@@ -68,7 +82,10 @@
    "quickSearch": 0,
    "ext": {
     "site": "https://api.ztcgi.com"
-   }
+   },
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "filterable": 1,
+   "timeout": 8
   },
   {
    "key": "YunDuo",
@@ -86,7 +103,9 @@
      "ZJ4k",
      "NB蓝光"
     ]
-   }
+   },
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "timeout": 8
   },
   {
    "key": "DongPian",
@@ -94,7 +113,10 @@
    "type": 3,
    "api": "csp_DongPian",
    "searchable": 1,
-   "filterable": 0
+   "filterable": 0,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "quickSearch": 1,
+   "timeout": 8
   },
   {
    "key": "JinPai",
@@ -102,7 +124,10 @@
    "type": 3,
    "api": "csp_JinPai",
    "searchable": 1,
-   "filterable": 1
+   "filterable": 1,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "quickSearch": 1,
+   "timeout": 8
   },
   {
    "key": "Gulu",
@@ -111,7 +136,9 @@
    "api": "csp_Gulu",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "filterable": 1,
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "timeout": 8
   },
   {
    "key": "feifan",
@@ -130,7 +157,9 @@
     "大陆综艺"
    ],
    "hide": 1,
-   "ext": "http://ffzy5.tv/api.php/provide/vod"
+   "ext": "http://ffzy5.tv/api.php/provide/vod",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "timeout": 8
   },
   {
    "key": "戏 曲",
@@ -140,7 +169,9 @@
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 0,
-   "ext": "https://z.qiqiv.cn/666/json/Blixq.json"
+   "ext": "https://z.qiqiv.cn/666/json/Blixq.json",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "timeout": 8
   },
   {
    "key": "相声小品",
@@ -150,7 +181,9 @@
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 0,
-   "ext": "https://z.qiqiv.cn/666/json/Blixs.json"
+   "ext": "https://z.qiqiv.cn/666/json/Blixs.json",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "timeout": 8
   },
   {
    "key": "演唱会",
@@ -160,7 +193,9 @@
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 0,
-   "ext": "https://z.qiqiv.cn/666/json/演唱会.json"
+   "ext": "https://z.qiqiv.cn/666/json/演唱会.json",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "timeout": 8
   },
   {
    "key": "MTV",
@@ -170,7 +205,9 @@
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 0,
-   "ext": "https://z.qiqiv.cn/666/json/MTV.json"
+   "ext": "https://z.qiqiv.cn/666/json/MTV.json",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "timeout": 8
   },
   {
    "key": "哔哩哔哩",
@@ -180,7 +217,9 @@
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 0,
-   "ext": "https://z.qiqiv.cn/666/json/Bili.json"
+   "ext": "https://z.qiqiv.cn/666/json/Bili.json",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "timeout": 8
   },
   {
    "key": "csp_Bili短剧",
@@ -190,7 +229,9 @@
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 0,
-   "ext": "https://z.qiqiv.cn/666/json/Bili短剧.json"
+   "ext": "https://z.qiqiv.cn/666/json/Bili短剧.json",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "timeout": 8
   },
   {
    "key": "影视解说",
@@ -200,7 +241,9 @@
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 0,
-   "ext": "https://z.qiqiv.cn/666/json/影视解说.json"
+   "ext": "https://z.qiqiv.cn/666/json/影视解说.json",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a111.txt",
+   "timeout": 8
   }
  ],
  "parses": [
