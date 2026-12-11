@@ -234,7 +234,7 @@
   },
   {
    "key": "Czsapp_A_S",
-   "name": "🍂┃厂长C┃秒播·V14",
+   "name": "🍂┃厂长C┃秒播·V17",
    "type": 3,
    "api": "csp_Czsapp",
    "searchable": 1,
@@ -246,7 +246,7 @@
   },
   {
    "key": "Czsapp_B_S",
-   "name": "🍂┃厂长D┃秒播·V14",
+   "name": "🍂┃厂长D┃秒播·V17",
    "type": 3,
    "api": "csp_Czsapp",
    "searchable": 1,
@@ -258,7 +258,7 @@
   },
   {
    "key": "AppDrama_A_S",
-   "name": "🍂┃苹果C┃1080P·V14",
+   "name": "🍂┃苹果C┃1080P·V17",
    "type": 3,
    "api": "csp_AppDrama",
    "searchable": 1,
@@ -270,7 +270,7 @@
   },
   {
    "key": "AppDrama_B_S",
-   "name": "🍂┃苹果D┃1080P·V14",
+   "name": "🍂┃苹果D┃1080P·V17",
    "type": 3,
    "api": "csp_AppDrama",
    "searchable": 1,
@@ -282,7 +282,7 @@
   },
   {
    "key": "YunDuo_A_S",
-   "name": "🍂┃大鹅C┃1080P·V14",
+   "name": "🍂┃大鹅C┃1080P·V17",
    "type": 3,
    "api": "csp_YunDuo",
    "searchable": 1,
@@ -294,7 +294,7 @@
   },
   {
    "key": "YunDuo_B_S",
-   "name": "🍂┃大鹅D┃1080P·V14",
+   "name": "🍂┃大鹅D┃1080P·V17",
    "type": 3,
    "api": "csp_YunDuo",
    "searchable": 1,
