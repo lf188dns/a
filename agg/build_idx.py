@@ -68,14 +68,14 @@ def jhash(s):
 def one(s):
     out = []
     rows = []
-    for pg in (1, 2, 3):
+    for pg in (1, 2, 3, 4):
         d = get(s['api'].rstrip('/') + '/?ac=detail&pg=' + str(pg))
         try:
             rows.extend(json.loads(d).get('list') or [])
         except Exception:
             pass
     lst = rows
-    for v in lst[:90]:
+    for v in lst[:200]:
         nm = (v.get('vod_name') or '').strip()
         if len(nm) < 2:
             continue
@@ -87,7 +87,8 @@ def one(s):
                 continue
             if kindof(u) == '':
                 continue
-            out.append({'n': s['name'], 'f': fg[i], 'u': u, 'name': nm, 's': s['name']})
+            out.append({'n': s['name'], 'f': fg[i], 'u': u, 'name': nm, 's': s['name'],
+                    'ty': (v.get('type_name') or '').strip(), 'yr': (v.get('vod_year') or '').strip()})
     return out
 
 def main():
@@ -95,7 +96,7 @@ def main():
         rows = [r for rs in ex.map(one, SRC) for r in rs]
     uniq = {}
     for r in rows:
-        uniq[(r['name'], r['u'])] = r
+        uniq[(r['name'], r['ty'], r['yr'], r['u'])] = r
     rows = list(uniq.values())
     with ThreadPoolExecutor(20) as ex:
         ok = list(ex.map(lambda r: probe(r['u']), rows))
@@ -103,26 +104,43 @@ def main():
     for r, o in zip(rows, ok):
         if not o:
             continue
-        idx.setdefault(r['name'], []).append({'n': r['n'], 'u': r['u'], 's': r['s']})
+        ky = r['name'] + '|' + r['ty'] + '|' + r['yr']
+        idx.setdefault(ky, []).append({'n': r['n'], 'u': r['u'], 's': r['s']})
     for k in idx:
         v = idx[k]
         v.sort(key=lambda x: 0 if '.m3u8' in x['u'] else 1)
         idx[k] = v[:5]
 
+    def kind(ty):
+        t = ty or ''
+        if '动漫' in t or '动画' in t:
+            return 'a'
+        if '剧' in t or '电视' in t:
+            return 'd'
+        return ''
+
     def base(item):
         k, v = item
+        nm, ty, yr = (k.split('|') + ['', '', ''])[:3]
         apis = {x['name']: x['api'] for x in SRC}
         api = apis.get(v[0].get('s'))
         if not api:
             return (k, None)
-        d = get(api.rstrip('/') + '/?ac=detail&wd=' + urllib.parse.quote(k))
+        d = get(api.rstrip('/') + '/?ac=detail&wd=' + urllib.parse.quote(nm))
         try:
             l = json.loads(d).get('list') or []
         except Exception:
             l = []
+        kd = kind(ty)
         for x in l:
-            if (x.get('vod_name') or '').strip() == k:
-                return (k, {kk: x.get(kk) for kk in ['vod_name', 'vod_pic', 'vod_content', 'vod_year', 'vod_area', 'vod_actor', 'vod_director', 'vod_remarks', 'type_name']})
+            if (x.get('vod_name') or '').strip() != nm:
+                continue
+            if kd and kind((x.get('type_name') or '')) not in ('', kd):
+                continue
+            y2 = (x.get('vod_year') or '').strip()
+            if yr and y2 and y2 != yr:
+                continue
+            return (k, {kk: x.get(kk) for kk in ['vod_name', 'vod_pic', 'vod_content', 'vod_year', 'vod_area', 'vod_actor', 'vod_director', 'vod_remarks', 'type_name']})
         return (k, None)
 
     with ThreadPoolExecutor(10) as ex:
@@ -136,7 +154,7 @@ def main():
     os.makedirs('s', exist_ok=True)
     buckets = {}
     for k, v in idx.items():
-        b = jhash(k) % 32
+        b = jhash(k.split('|')[0]) % 32
         buckets.setdefault(b, {})[k] = v
     for b in range(32):
         d = buckets.get(b, {})
