@@ -1,0 +1,216 @@
+{
+ "flags": [],
+ "parses": [],
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a175.txt",
+ "sites": [
+  {
+   "key": "he",
+   "name": "🛰懂片·聚合·V84",
+   "type": 3,
+   "api": "csp_HeCms",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "{\"sites\": [{\"name\": \"无尽\", \"api\": \"https://api.wujinapi.me/api.php/provide/vod\"}, {\"name\": \"暴风\", \"api\": \"https://bfzy2.tv/api.php/provide/vod\"}, {\"name\": \"最大\", \"api\": \"https://api.zuidapi.com/api.php/provide/vod\"}, {\"name\": \"魔都\", \"api\": \"https://www.mdzyapi.com/api.php/provide/vod\"}, {\"name\": \"360\", \"api\": \"https://360zyzz.com/api.php/provide/vod\"}, {\"name\": \"红牛\", \"api\": \"https://www.hongniuzy2.com/api.php/provide/vod\"}, {\"name\": \"优酷\", \"api\": \"https://api.ukuapi88.com/api.php/provide/vod\"}, {\"name\": \"量子\", \"api\": \"https://lzizy4.com/api.php/provide/vod\"}, {\"name\": \"百度\", \"api\": \"https://api.apibdzy.com/api.php/provide/vod\"}, {\"name\": \"非凡\", \"api\": \"http://api.ffzyapi.com/api.php/provide/vod\"}, {\"name\": \"闪电\", \"api\": \"https://sdzyapi.com/api.php/provide/vod\"}, {\"name\": \"速播\", \"api\": \"https://subocj.com/api.php/provide/vod\"}, {\"name\": \"天涯\", \"api\": \"https://tyyszy.com/api.php/provide/vod\"}, {\"name\": \"黑料\", \"api\": \"https://www.heiliaozyapi.com/api.php/provide/vod\"}, {\"name\": \"虎牙\", \"api\": \"https://www.huyaapi.com/api.php/provide/vod\"}, {\"name\": \"金鹰\", \"api\": \"https://jyzyapi.com/api.php/provide/vod\"}, {\"name\": \"光速\", \"api\": \"https://api.guangsuapi.com/api.php/provide/vod\"}, {\"name\": \"豪华\", \"api\": \"https://hhzyapi.com/api.php/provide/vod\"}, {\"name\": \"豪华2\", \"api\": \"http://hhzyapi.com/api.php/provide/vod\"}, {\"name\": \"光速2\", \"api\": \"http://api.guangsuapi.com/api.php/provide/vod\"}, {\"name\": \"量子2\", \"api\": \"http://lzizy4.com/api.php/provide/vod\"}, {\"name\": \"虎牙2\", \"api\": \"http://www.huyaapi.com/api.php/provide/vod\"}], \"homeApi\": \"http://v.rbotv.cn\"}",
+   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/a151.txt"
+  },
+  {
+   "key": "c1",
+   "name": "无尽",
+   "type": 1,
+   "api": "https://api.wujinapi.me/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c2",
+   "name": "暴风",
+   "type": 1,
+   "api": "https://bfzy2.tv/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c3",
+   "name": "最大",
+   "type": 1,
+   "api": "https://api.zuidapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c4",
+   "name": "魔都",
+   "type": 1,
+   "api": "https://www.mdzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c5",
+   "name": "360",
+   "type": 1,
+   "api": "https://360zyzz.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c6",
+   "name": "红牛",
+   "type": 1,
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c7",
+   "name": "优酷",
+   "type": 1,
+   "api": "https://api.ukuapi88.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c8",
+   "name": "量子",
+   "type": 1,
+   "api": "https://lzizy4.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c9",
+   "name": "百度",
+   "type": 1,
+   "api": "https://api.apibdzy.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c10",
+   "name": "非凡",
+   "type": 1,
+   "api": "http://api.ffzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c11",
+   "name": "闪电",
+   "type": 1,
+   "api": "https://sdzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c12",
+   "name": "速播",
+   "type": 1,
+   "api": "https://subocj.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c13",
+   "name": "天涯",
+   "type": 1,
+   "api": "https://tyyszy.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c14",
+   "name": "黑料",
+   "type": 1,
+   "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c15",
+   "name": "虎牙",
+   "type": 1,
+   "api": "https://www.huyaapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c16",
+   "name": "金鹰",
+   "type": 1,
+   "api": "https://jyzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c17",
+   "name": "光速",
+   "type": 1,
+   "api": "https://api.guangsuapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c18",
+   "name": "豪华",
+   "type": 1,
+   "api": "https://hhzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c19",
+   "name": "豪华2",
+   "type": 1,
+   "api": "http://hhzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c20",
+   "name": "光速2",
+   "type": 1,
+   "api": "http://api.guangsuapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c21",
+   "name": "量子2",
+   "type": 1,
+   "api": "http://lzizy4.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  },
+  {
+   "key": "c22",
+   "name": "虎牙2",
+   "type": 1,
+   "api": "http://www.huyaapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0
+  }
+ ]
+}
