@@ -56,6 +56,15 @@ def kindof(u):
         return 'mp4'
     return probe(u)
 
+
+def jhash(s):
+    h = 0
+    for ch in s:
+        h = (31 * h + ord(ch)) & 0xFFFFFFFF
+    if h >= 0x80000000:
+        h -= 0x100000000
+    return abs(h)
+
 def one(s):
     out = []
     rows = []
@@ -122,7 +131,17 @@ def main():
                 idx[k] = {'b': b, 'l': idx[k]}
             else:
                 idx.pop(k, None)
-    json.dump({'t': int(time.time()), 'n': len(idx), 'd': idx}, open('idx.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    json.dump({'t': int(time.time()), 'v': int(time.time()), 'n': len(idx), 'b': 32, 'd': idx}, open('idx.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    import os
+    os.makedirs('s', exist_ok=True)
+    buckets = {}
+    for k, v in idx.items():
+        b = jhash(k) % 32
+        buckets.setdefault(b, {})[k] = v
+    for b in range(32):
+        d = buckets.get(b, {})
+        json.dump({'b': b, 'n': len(d), 'd': d}, open('s/%d.json' % b, 'w'), ensure_ascii=False, separators=(',', ':'))
+    json.dump({'v': int(time.time()), 'b': 32, 'n': len(idx)}, open('s/ver.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     print('names', len(idx), 'lines', sum(len(v['l']) for v in idx.values()))
 
 main()
