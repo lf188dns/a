@@ -19,12 +19,42 @@ def first_url(pu):
     e = pu.split('#')[0]
     return fix(e.split('$')[-1].strip())
 
-def probe(u, t=4):
+def probe(u, depth=0, t=4):
+    """返回 m3u8/mp4/mkv/flv，判不出来返回空串；html 里再捞一次 m3u8"""
     try:
-        b = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=t).read(64)
-        return b'#EXTM3U' in b
+        req = urllib.request.Request(u, headers=dict(UA, **{'Range': 'bytes=0-4095'}))
+        r = urllib.request.urlopen(req, timeout=t)
+        if r.getcode() not in (200, 206):
+            return ''
+        ct = (r.headers.get('Content-Type') or '').lower()
+        b = r.read(4096)
+        if len(b) >= 8 and b[4:8] == b'ftyp':
+            return 'mp4'
+        if b[:4] == b'\x1aE\xdf\xa3':
+            return 'mkv'
+        if b[:3] == b'FLV':
+            return 'flv'
+        txt = b.decode('utf-8', 'ignore')
+        if '#EXTM3U' in txt:
+            return 'm3u8' if ('#EXTINF' in txt or '#EXT-X-STREAM-INF' in txt) else ''
+        if 'html' in ct or txt.lstrip().startswith('<'):
+            if depth < 1:
+                m = re.search(r'https?://[^"\'<> ]+?\.m3u8[^"\'<> ]*', txt.replace('\\/', '/'))
+                if m:
+                    return probe(m.group(0), depth + 1, t)
+        return ''
     except Exception:
-        return False
+        return ''
+
+def kindof(u):
+    if not u:
+        return ''
+    l = u.lower()
+    if '.m3u8' in l:
+        return 'm3u8'
+    if '.mp4' in l:
+        return 'mp4'
+    return probe(u)
 
 def one(s):
     out = []
@@ -46,7 +76,7 @@ def one(s):
             u = first_url(ug[i])
             if not u.startswith('http'):
                 continue
-            if '.m3u8' not in u and '.mp4' not in u:
+            if kindof(u) == '':
                 continue
             out.append({'n': s['name'], 'f': fg[i], 'u': u, 'name': nm, 's': s['name']})
     return out
