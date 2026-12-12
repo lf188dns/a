@@ -59,14 +59,14 @@ def kindof(u):
 def one(s):
     out = []
     rows = []
-    for pg in (1, 2):
+    for pg in (1, 2, 3):
         d = get(s['api'].rstrip('/') + '/?ac=detail&pg=' + str(pg))
         try:
             rows.extend(json.loads(d).get('list') or [])
         except Exception:
             pass
     lst = rows
-    for v in lst[:60]:
+    for v in lst[:90]:
         nm = (v.get('vod_name') or '').strip()
         if len(nm) < 2:
             continue
@@ -96,7 +96,9 @@ def main():
             continue
         idx.setdefault(r['name'], []).append({'n': r['n'], 'u': r['u'], 's': r['s']})
     for k in idx:
-        idx[k] = idx[k][:6]
+        v = idx[k]
+        v.sort(key=lambda x: 0 if '.m3u8' in x['u'] else 1)
+        idx[k] = v[:5]
 
     def base(item):
         k, v = item
